@@ -1,4 +1,4 @@
-## 13. AI Usage Report
+##AI Usage Report
 
 **Tools used**
 - Gemini (Auto): to learn the concepts (Bayes' theorem, Monte Carlo).
