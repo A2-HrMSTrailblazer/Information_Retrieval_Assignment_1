@@ -1,5 +1,3 @@
-##AI Usage Report
-
 **Tools used**
 - Gemini (Auto): to learn the concepts (Bayes' theorem, Monte Carlo).
 - Claude (Opus 5.5, claude.ai): to write and run the code for sections 9–12 and help me to practice the problem over and over again.
